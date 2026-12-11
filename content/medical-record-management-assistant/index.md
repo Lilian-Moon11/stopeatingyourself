@@ -1,8 +1,6 @@
-\---
-
+---
 title: Medical Record Management Assistant
-
-\---
+---
 
 
 
